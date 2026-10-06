@@ -27,6 +27,8 @@ const PATHS = {
   close: <><path d="M6 6l12 12M18 6L6 18" /></>,
   chevron: <path d="M6 9l6 6 6-6" />,
   search: <><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></>,
+  quote: <path d="M9.5 7C6.5 8 5 10.3 5 13.8V17h4.3v-4.2H7.6c0-2 .9-3.3 2.8-3.9zM18.5 7c-3 1-4.5 3.3-4.5 6.8V17h4.3v-4.2h-1.7c0-2 .9-3.3 2.8-3.9z" />,
+  star: <path d="M12 3.2l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16l-5.1 2.6 1.1-5.6-4.2-3.9 5.7-.7z" />,
 };
 
 export default function Icon({ name, size = 20, className = '', ...rest }) {

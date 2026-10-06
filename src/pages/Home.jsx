@@ -6,10 +6,11 @@ import SectionHeader from '../components/ui/SectionHeader.jsx';
 import ServiceCard from '../components/ui/ServiceCard.jsx';
 import PostCard from '../components/ui/PostCard.jsx';
 import CtaBand from '../components/ui/CtaBand.jsx';
+import Testimonials from '../components/ui/Testimonials.jsx';
 import { business } from '../data/business.js';
 import { services } from '../data/services.js';
 import { posts } from '../data/blog.js';
-import { whyChooseUs, steps, trustPoints, scopeNote, mission, vision, testimonials } from '../data/content.js';
+import { whyChooseUs, steps, trustPoints, scopeNote, mission, vision } from '../data/content.js';
 import { organizationSchema, websiteSchema } from '../utils/structuredData.js';
 
 export default function Home() {
@@ -55,8 +56,8 @@ export default function Home() {
       {/* Trust bar */}
       <section className="trust">
         <div className="wrap">
-          {trustPoints.map((t) => (
-            <div className="trust-item" key={t.text}>
+          {trustPoints.map((t, i) => (
+            <div className="trust-item reveal r-zoom" key={t.text} style={{ transitionDelay: `${i * 80}ms` }}>
               <span className="i"><Icon name={t.icon} size={19} /></span>{t.text}
             </div>
           ))}
@@ -66,10 +67,10 @@ export default function Home() {
       {/* About preview */}
       <section>
         <div className="wrap grid2">
-          <div className="media">
+          <div className="media reveal r-left">
             <img src="/images/6.png" alt="A caregiver and client together at home" width="520" height="420" loading="lazy" />
           </div>
-          <div className="reveal">
+          <div className="reveal r-right">
             <SectionHeader eyebrow="Who We Are" icon="hands" title="Care that feels personal, not procedural" centered={false} />
             <p>
               Choosing care for someone you love is one of the hardest decisions a family makes. You want
@@ -146,26 +147,10 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section>
-        <div className="wrap">
-          <SectionHeader eyebrow="Families We Serve" icon="heart" title="What families tell us" />
-          <div className="grid3">
-            {testimonials.map((t) => (
-              <blockquote className="val reveal" key={t.name} style={{ margin: 0 }}>
-                <span className="i"><Icon name="heart" size={26} /></span>
-                <p style={{ fontSize: '15px', color: 'var(--ink)', marginTop: '10px' }}>“{t.quote}”</p>
-                <footer style={{ marginTop: '12px' }}>
-                  <strong style={{ color: 'var(--navy)' }}>{t.name}</strong>
-                  <span style={{ display: 'block', fontSize: '13px', color: 'var(--muted)' }}>{t.role}</span>
-                </footer>
-              </blockquote>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Testimonials />
 
       {/* Scope note */}
-      <section className="alt">
+      <section>
         <div className="wrap">
           <SectionHeader eyebrow="Important" icon="shield" title="Scope of our care" />
           <div className="note" style={{ maxWidth: '900px', margin: '0 auto' }}>{scopeNote}</div>
@@ -173,7 +158,7 @@ export default function Home() {
       </section>
 
       {/* Latest blog posts */}
-      <section>
+      <section className="alt">
         <div className="wrap">
           <SectionHeader eyebrow="From the Blog" icon="book" title="Guidance for families" lead="Practical writing on senior care, dementia, VA benefits and paying for care in Texas." />
           <div className="posts">
