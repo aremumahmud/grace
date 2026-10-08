@@ -17,10 +17,22 @@ export const steps = [
 
 export const trustPoints = [
   { icon: 'shield', text: 'Screened & Background-Checked' },
-  { icon: 'medal', text: 'Veteran-Friendly Care' },
+  { icon: 'medal', text: 'Veteran-Owned & Operated' },
   { icon: 'clock', text: 'Available 24/7' },
   { icon: 'pin', text: 'Serving All of Dallas County' },
 ];
+
+// The founders' personal story — written in the owner's voice.
+export const ourStory = {
+  eyebrow: 'Our Story',
+  title: 'Veteran-owned, and born from caring for our own',
+  paragraphs: [
+    'Grace & Valor Senior Care is a veteran-owned, family-run business. My husband and I built it side by side — service runs in our family, and so does caregiving.',
+    'Long before this was ever a business, it was personal. I was there for my grandmother through Alzheimer’s, and for my Mamaw through dementia. I learned first-hand what those long days ask of a family — the patience, the small routines that steady a hard afternoon, and how much it matters to have someone who treats your loved one the way they would treat their own.',
+    'That is the standard we hold every caregiver to. It is why we protect caregiver continuity, why we move at your loved one’s pace, and why “Valor” is in our name — for the veterans we serve, and for the families who quietly carry this every single day.',
+  ],
+  signature: 'Grace & Valor Senior Care — a wife-and-husband team',
+};
 
 export const scopeNote =
   'Grace & Valor Senior Care provides non-medical personal care and companionship in the home. We are not a home health agency, hospice or licensed medical provider, and we do not provide skilled nursing, therapy, medical diagnosis or treatment. Our caregivers do not administer medications, perform injections or infusions, provide wound or catheter care, or carry out any task that Texas law reserves for licensed medical professionals. Nothing on this website is medical, legal or benefits advice. For medical concerns, contact the client’s physician; in an emergency, call 911.';

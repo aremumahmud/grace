@@ -21,7 +21,7 @@ export default function Navbar() {
     <header>
       <div className="wrap nav">
         <Link className="brand" to="/" aria-label={`${business.name} — home`}>
-          <img src="/images/logo.png" alt={business.name} width="58" height="48" />
+          <img src="/images/logo.png" alt={business.name} width="68" height="68" />
         </Link>
 
         <nav aria-label="Primary">

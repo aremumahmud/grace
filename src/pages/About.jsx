@@ -5,7 +5,7 @@ import Icon from '../components/ui/Icon.jsx';
 import Button from '../components/ui/Button.jsx';
 import CtaBand from '../components/ui/CtaBand.jsx';
 import { business } from '../data/business.js';
-import { whyChooseUs, mission, vision, scopeNote } from '../data/content.js';
+import { whyChooseUs, mission, vision, scopeNote, ourStory } from '../data/content.js';
 import { breadcrumbSchema } from '../utils/structuredData.js';
 
 export default function About() {
@@ -14,10 +14,10 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About Us — Warm, Trustworthy Senior Care"
-        description={`${business.name} is a non-medical senior care agency based in ${business.address.city}, TX, serving families across Dallas County. Learn who we are, our mission, and how we work.`}
+        title="About Us — Veteran-Owned Senior Care"
+        description={`${business.name} is a veteran-owned, family-run non-medical senior care agency in ${business.address.city}, TX. Founded by a wife-and-husband team who cared for their own loved ones through Alzheimer's and dementia. Serving families across Dallas County.`}
         path="/about"
-        keywords="about Grace & Valor Senior Care, senior care agency Rowlett TX, non-medical home care Dallas County"
+        keywords="veteran-owned senior care Rowlett TX, family-run home care, about Grace & Valor Senior Care, non-medical home care Dallas County, Alzheimer's dementia family caregivers"
         jsonLd={breadcrumbSchema(trail)}
       />
 
@@ -26,13 +26,21 @@ export default function About() {
           <Breadcrumbs trail={trail} />
           <span className="eyebrow"><span className="i"><Icon name="hands" size={16} /></span>About Us</span>
           <h1>Warm, trustworthy, and focused on the individual.</h1>
+          <div className="badge-row">
+            <span className="pay-strip" style={{ margin: 0 }}>
+              <span><span className="i"><Icon name="medal" size={14} /></span>Veteran-Owned &amp; Family-Run</span>
+            </span>
+            <span className="pay-strip" style={{ margin: 0 }}>
+              <span><span className="i"><Icon name="pin" size={14} /></span>Rowlett &amp; Dallas County</span>
+            </span>
+          </div>
         </div>
       </section>
 
       <section style={{ paddingTop: '20px' }}>
         <div className="wrap grid2">
           <div className="media">
-            <img src="/images/8.png" alt={`The team at ${business.name}`} width="520" height="440" />
+            <img src="/images/3.png" alt={`A ${business.shortName} caregiver supporting an older client at home`} width="520" height="440" />
           </div>
           <div>
             <SectionHeader eyebrow="Who We Are" icon="person" title="Senior care that treats every client like family" centered={false} />
@@ -49,6 +57,22 @@ export default function About() {
               {business.shortName} is built to feel different from large, impersonal agencies — warm, trustworthy,
               professional, and genuinely focused on the individual.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Our Story — the founders */}
+      <section className="alt">
+        <div className="wrap grid2" style={{ alignItems: 'center' }}>
+          <div>
+            <SectionHeader eyebrow={ourStory.eyebrow} icon="medal" title={ourStory.title} centered={false} />
+            {ourStory.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+            <p style={{ fontFamily: "'Playfair Display', Georgia, serif", fontStyle: 'italic', color: 'var(--navy)', marginTop: '6px' }}>
+              — {ourStory.signature}
+            </p>
+          </div>
+          <div className="media reveal r-right">
+            <img src="/images/1.png" alt="A caregiver sharing a tender moment with an older client outdoors" width="520" height="440" loading="lazy" />
           </div>
         </div>
       </section>

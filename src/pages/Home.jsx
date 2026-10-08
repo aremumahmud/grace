@@ -68,7 +68,7 @@ export default function Home() {
       <section>
         <div className="wrap grid2">
           <div className="media reveal r-left">
-            <img src="/images/6.png" alt="A caregiver and client together at home" width="520" height="420" loading="lazy" />
+            <img src="/images/5.png" alt="A caregiver sharing a warm moment with an older client at home" width="520" height="420" loading="lazy" />
           </div>
           <div className="reveal r-right">
             <SectionHeader eyebrow="Who We Are" icon="hands" title="Care that feels personal, not procedural" centered={false} />

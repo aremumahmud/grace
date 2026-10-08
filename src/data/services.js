@@ -9,7 +9,7 @@ export const services = [
     short: 'Bathing, dressing and grooming, handled with dignity.',
     heading: 'Dignified Help With Bathing, Dressing and Grooming',
     lead: 'The daily essentials, delivered with patience and respect for privacy.',
-    image: '/images/1.png',
+    image: '/images/3.png',
     included: [
       'Bathing, showering and bed baths',
       'Dressing and choosing clothing',
@@ -31,7 +31,7 @@ export const services = [
     short: 'Discreet, respectful support with the most private needs.',
     heading: 'Discreet, Respectful, Never Rushed',
     lead: 'The part of care families find hardest to discuss — handled quietly and with dignity.',
-    image: '/images/2.png',
+    image: '/images/4.png',
     included: [
       'Assistance to and from the bathroom',
       'Support with toileting and clean-up',
@@ -53,7 +53,7 @@ export const services = [
     short: 'Safe transfers, steady walking support and fall prevention.',
     heading: 'Steady Support, Fewer Falls',
     lead: 'Help moving safely around the home — the single biggest factor in staying independent.',
-    image: '/images/3.png',
+    image: '/images/1.png',
     included: [
       'Transfer assistance — bed, chair, shower and vehicle',
       'Standing and walking support',
@@ -75,7 +75,7 @@ export const services = [
     short: 'Home-cooked meals your loved one will actually eat.',
     heading: 'Nourishment, Cooked in the Home',
     lead: 'Fresh meals prepared to preference and dietary need, plus company at the table.',
-    image: '/images/4.png',
+    image: '/images/6.png',
     included: [
       'Planning meals around preferences and dietary needs',
       'Grocery shopping and kitchen stocking',
@@ -98,7 +98,7 @@ export const services = [
     short: 'A clean, tidy home that stays safe to move through.',
     heading: 'A Home That Stays Safe to Move Through',
     lead: 'The light household work that keeps a home comfortable and hazard-free.',
-    image: '/images/5.png',
+    image: '/images/10.png',
     included: [
       'Dusting, vacuuming and general tidying',
       'Dishes and kitchen cleaning',
@@ -120,7 +120,7 @@ export const services = [
     short: 'Conversation, company and a familiar face each visit.',
     heading: 'Company, Connection and a Familiar Face',
     lead: 'Company and connection for seniors who spend too much of the day alone.',
-    image: '/images/6.png',
+    image: '/images/5.png',
     included: [
       'Conversation and genuine company',
       'Cards, puzzles, reading, music and hobbies',
@@ -185,7 +185,7 @@ export const services = [
     short: 'Calm, patient care built around routine and reassurance.',
     heading: 'Patient, Familiar, Routine-Led Memory Support',
     lead: 'Non-medical memory support built around routine, reassurance and a face your loved one recognises.',
-    image: '/images/9.png',
+    image: '/images/4.png',
     included: [
       'Consistent daily routines that reduce confusion',
       'Gentle redirection during agitation or distress',

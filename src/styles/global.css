@@ -133,7 +133,7 @@ header {
 }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 86px; gap: 18px; }
 .brand { display: inline-flex; align-items: center; }
-.brand img { height: 58px; width: auto; }
+.brand img { height: 68px; width: auto; }
 nav > ul { display: flex; gap: 26px; list-style: none; align-items: center; }
 nav > ul > li { position: relative; }
 nav > ul > li > a,

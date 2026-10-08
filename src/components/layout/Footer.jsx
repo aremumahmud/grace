@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="wrap">
         <div className="f-grid">
           <div>
-            <img className="f-logo" src="/images/logo.png" alt={business.name} width="76" height="63" />
+            <img className="f-logo" src="/images/logo.png" alt={business.name} width="76" height="76" />
             <p className="f-intro">
               Non-medical senior care at home in {business.address.city} and across Dallas County — personal
               care, companionship, memory support and veteran care.
