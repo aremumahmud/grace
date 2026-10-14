@@ -15,7 +15,7 @@ export default function About() {
     <>
       <Seo
         title="About Us — Veteran-Owned Senior Care"
-        description={`${business.name} is a veteran-owned, family-run non-medical senior care agency in ${business.address.city}, TX. Founded by a wife-and-husband team who cared for their own loved ones through Alzheimer's and dementia. Serving families across Dallas County.`}
+        description={`${business.name} is a veteran-owned, family-run non-medical senior care agency in ${business.address.city}, TX. Founded by a wife-and-husband team who cared for their own loved ones through Alzheimer's and dementia. Serving families across all of DFW and surrounding areas.`}
         path="/about"
         keywords="veteran-owned senior care Rowlett TX, family-run home care, about Grace & Valor Senior Care, non-medical home care Dallas County, Alzheimer's dementia family caregivers"
         jsonLd={breadcrumbSchema(trail)}
@@ -31,7 +31,7 @@ export default function About() {
               <span><span className="i"><Icon name="medal" size={14} /></span>Veteran-Owned &amp; Family-Run</span>
             </span>
             <span className="pay-strip" style={{ margin: 0 }}>
-              <span><span className="i"><Icon name="pin" size={14} /></span>Rowlett &amp; Dallas County</span>
+              <span><span className="i"><Icon name="pin" size={14} /></span>All of DFW &amp; Surrounding Areas</span>
             </span>
           </div>
         </div>
@@ -46,8 +46,8 @@ export default function About() {
             <SectionHeader eyebrow="Who We Are" icon="person" title="Senior care that treats every client like family" centered={false} />
             <p>
               {business.name} is a non-medical senior care agency based at {business.address.street} in
-              {' '}{business.address.city}, {business.address.regionName}, serving families across Dallas County and the
-              surrounding communities.
+              {' '}{business.address.city}, {business.address.regionName}, serving families across all of DFW and the
+              surrounding areas.
             </p>
             <p>
               We provide caregivers who help older adults stay safe, comfortable and independent in their own

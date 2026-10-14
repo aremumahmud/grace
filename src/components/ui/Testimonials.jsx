@@ -26,7 +26,7 @@ export default function Testimonials() {
   return (
     <section className="alt">
       <div className="wrap">
-        <SectionHeader eyebrow="Families We Serve" icon="heart" title="What families tell us" lead="Real words from families across Rowlett and Dallas County who trusted us with someone they love." />
+        <SectionHeader eyebrow="Families We Serve" icon="heart" title="What families tell us" lead="Real words from families across Rowlett and the DFW area who trusted us with someone they love." />
         <div className="t-grid">
           {testimonials.map((t, i) => (
             <figure className="t-card reveal" key={t.name} style={{ transitionDelay: `${i * 90}ms` }}>

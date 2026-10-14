@@ -16,7 +16,7 @@ export const posts = [
     "title": "VA Benefits That Can Pay for Home Care in Texas: What Families Miss",
     "category": "Veterans & Benefits",
     "excerpt": "Aid and Attendance, Housebound, and VA Community Care — what each one is, who qualifies, and the step where most applications stall.",
-    "image": "/images/5.png",
+    "image": "/images/2.png",
     "date": "2026-08-20",
     "author": "The Grace & Valor Team",
     "featured": true,

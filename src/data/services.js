@@ -53,7 +53,7 @@ export const services = [
     short: 'Safe transfers, steady walking support and fall prevention.',
     heading: 'Steady Support, Fewer Falls',
     lead: 'Help moving safely around the home — the single biggest factor in staying independent.',
-    image: '/images/1.png',
+    image: '/images/9.png',
     included: [
       'Transfer assistance — bed, chair, shower and vehicle',
       'Standing and walking support',

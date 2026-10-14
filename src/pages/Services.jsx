@@ -14,7 +14,7 @@ export default function Services() {
     <>
       <Seo
         title="Senior Care Services in Rowlett, TX"
-        description="Non-medical senior care services from Grace & Valor — personal care, mobility assistance, meal preparation, companionship, dementia support and more across Rowlett and Dallas County."
+        description="Non-medical senior care services from Grace & Valor — personal care, mobility assistance, meal preparation, companionship, dementia support and more across Rowlett and all of DFW and surrounding areas."
         path="/services"
         keywords="senior care services Rowlett, personal care, dementia support, companionship, meal preparation, mobility assistance, medication reminders"
         jsonLd={breadcrumbSchema(trail)}

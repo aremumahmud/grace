@@ -20,14 +20,14 @@ const offer = [
   'Schedules built around your availability',
   'Ongoing training and supervisory support',
   'A team that answers the phone when you need us',
-  'Work close to home across Dallas County',
+  'Work close to home across DFW and surrounding areas',
 ];
 
 const openRoles = [
-  { title: 'Caregiver / Personal Care Aide', type: 'Full-time & Part-time', area: 'Rowlett & Dallas County' },
+  { title: 'Caregiver / Personal Care Aide', type: 'Full-time & Part-time', area: 'Rowlett & DFW' },
   { title: 'Companion Caregiver', type: 'Part-time', area: 'Rowlett, Garland, Sachse' },
   { title: 'Dementia Care Specialist', type: 'Full-time', area: 'DFW Metroplex' },
-  { title: 'Overnight / Live-in Caregiver', type: 'Flexible', area: 'Dallas County' },
+  { title: 'Overnight / Live-in Caregiver', type: 'Flexible', area: 'DFW & surrounding areas' },
 ];
 
 export default function Careers() {
@@ -36,8 +36,8 @@ export default function Careers() {
   return (
     <>
       <Seo
-        title="Careers — Caregiver Jobs in Rowlett & Dallas County"
-        description={`Join ${business.name}. We hire caregivers for temperament as much as experience. Consistent clients, flexible schedules and real support across Dallas County.`}
+        title="Careers — Caregiver Jobs in Rowlett & DFW"
+        description={`Join ${business.name}. We hire caregivers for temperament as much as experience. Consistent clients, flexible schedules and real support across all of DFW and surrounding areas.`}
         path="/careers"
         keywords="caregiver jobs Rowlett TX, senior care careers Dallas County, home care jobs, caregiver hiring"
         jsonLd={breadcrumbSchema(trail)}

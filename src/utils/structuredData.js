@@ -14,7 +14,7 @@ export const organizationSchema = {
   url: business.siteUrl,
   logo: `${business.siteUrl}/images/logo.png`,
   image: `${business.siteUrl}/og-image.png`,
-  telephone: '+14699965917',
+  telephone: '+14698532397',
   email: business.email,
   address: {
     '@type': 'PostalAddress',
@@ -27,7 +27,9 @@ export const organizationSchema = {
   geo: { '@type': 'GeoCoordinates', latitude: business.geo.lat, longitude: business.geo.lng },
   areaServed: [
     { '@type': 'City', name: 'Rowlett' },
-    { '@type': 'AdministrativeArea', name: 'Dallas County' },
+    { '@type': 'City', name: 'Dallas' },
+    { '@type': 'City', name: 'Fort Worth' },
+    { '@type': 'AdministrativeArea', name: 'Dallas–Fort Worth Metroplex' },
     { '@type': 'AdministrativeArea', name: 'Texas' },
   ],
   openingHours: business.openingHours,
@@ -73,7 +75,7 @@ export function serviceSchema(service) {
     name: service.title,
     description: service.lead,
     provider: { '@id': `${business.siteUrl}/#organization` },
-    areaServed: { '@type': 'AdministrativeArea', name: 'Dallas County, Texas' },
+    areaServed: { '@type': 'AdministrativeArea', name: 'Dallas–Fort Worth Metroplex, Texas' },
     url: `${business.siteUrl}/services/${service.slug}`,
   };
 }

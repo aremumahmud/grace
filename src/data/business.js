@@ -4,9 +4,9 @@ export const business = {
   name: 'Grace & Valor Senior Care',
   shortName: 'Grace & Valor',
   tagline: 'Compassionate non-medical senior care in Rowlett, TX',
-  phone: '(469) 996-5917',
-  phoneRaw: '4699965917',
-  phoneHref: 'tel:+14699965917',
+  phone: '(469) 853-2397',
+  phoneRaw: '4698532397',
+  phoneHref: 'tel:+14698532397',
   email: 'rachaelcastillo88@gmail.com',
   emailHref: 'mailto:rachaelcastillo88@gmail.com',
   address: {
@@ -23,7 +23,7 @@ export const business = {
   paymentAccepted: ['Private pay', 'Medicaid', 'VA benefits'],
   paymentAcceptedText: 'Private pay, Medicaid and VA benefits accepted',
   serviceAreas: ['Rowlett', 'Garland', 'Sachse', 'Wylie', 'Rockwall', 'Heath', 'Murphy'],
-  serviceAreaText: 'Rowlett and across Dallas County',
+  serviceAreaText: 'Rowlett and all of DFW and surrounding areas',
   geo: { lat: 32.9029, lng: -96.5638 },
   // Update to the production domain when deployed.
   siteUrl: 'https://graceandvalorseniorcare.com',

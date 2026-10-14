@@ -11,7 +11,7 @@ export default function Footer() {
           <div>
             <img className="f-logo" src="/images/logo.png" alt={business.name} width="76" height="76" />
             <p className="f-intro">
-              Non-medical senior care at home in {business.address.city} and across Dallas County — personal
+              Non-medical senior care at home in {business.address.city} and across all of DFW and surrounding areas — personal
               care, companionship, memory support and veteran care.
             </p>
             <div className="badge-row">
@@ -69,7 +69,7 @@ export default function Footer() {
 
         <div className="f-bot">
           <span>© {business.copyrightYear} {business.name}. All rights reserved.</span>
-          <span>{business.address.city}, {business.address.region} · Dallas County</span>
+          <span>{business.address.city}, {business.address.region} · All of DFW &amp; surrounding areas</span>
         </div>
       </div>
     </footer>

@@ -19,7 +19,7 @@ export const trustPoints = [
   { icon: 'shield', text: 'Screened & Background-Checked' },
   { icon: 'medal', text: 'Veteran-Owned & Operated' },
   { icon: 'clock', text: 'Available 24/7' },
-  { icon: 'pin', text: 'Serving All of Dallas County' },
+  { icon: 'pin', text: 'All of DFW & Surrounding Areas' },
 ];
 
 // The founders' personal story — written in the owner's voice.

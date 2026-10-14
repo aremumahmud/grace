@@ -3,7 +3,7 @@ import { business } from '../../data/business.js';
 
 const DEFAULT_TITLE = `${business.name} — Compassionate In-Home Senior Care in ${business.address.city}, ${business.address.region}`;
 const DEFAULT_DESC =
-  'Grace & Valor Senior Care provides compassionate non-medical senior care in Rowlett, TX and across Dallas County — personal care, companionship, dementia support, veteran home care, respite and 24-hour care. Private pay, Medicaid and VA accepted.';
+  'Grace & Valor Senior Care provides compassionate non-medical senior care in Rowlett, TX and across all of DFW and surrounding areas — personal care, companionship, dementia support, veteran home care, respite and 24-hour care. Private pay, Medicaid and VA accepted.';
 
 /**
  * Per-page SEO: title, description, canonical, Open Graph, Twitter, keywords,

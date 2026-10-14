@@ -72,7 +72,7 @@ export default function BlogPost() {
           <div dangerouslySetInnerHTML={{ __html: post.bodyHtml }} />
 
           <div className="note">
-            {business.name} serves {business.address.city} and Dallas County. {business.paymentAcceptedText}.
+            {business.name} serves {business.address.city} and all of DFW and surrounding areas. {business.paymentAcceptedText}.
             Call <a href={business.phoneHref}><strong>{business.phone}</strong></a> for a free consultation.
           </div>
 
