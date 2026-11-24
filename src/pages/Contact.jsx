@@ -15,7 +15,7 @@ export default function Contact() {
     { icon: 'mail', label: 'Email', value: business.email, href: business.emailHref },
     { icon: 'pin', label: 'Address', value: `${business.address.street}, ${business.address.city}, ${business.address.region} ${business.address.postalCode}` },
     { icon: 'clock', label: 'Availability', value: business.hours },
-    { icon: 'people', label: 'Service Area', value: business.serviceAreas.join(', ') },
+    { icon: 'people', label: 'Service Area', value: 'Dallas–Fort Worth, surrounding communities & East Texas' },
     { icon: 'card', label: 'Payment Accepted', value: business.paymentAcceptedText },
   ];
 

@@ -19,7 +19,7 @@ export const services = [
       'Evening routines and settling for the night',
       'A steady pace, never a rushed one',
     ],
-    who: 'Seniors across Rowlett and Dallas County who are managing at home but can no longer complete personal care tasks safely alone — often after a fall, a hospital stay, or a gradual loss of strength.',
+    who: 'Seniors across the Dallas–Fort Worth area, surrounding communities and East Texas who are managing at home but can no longer complete personal care tasks safely alone — often after a fall, a hospital stay, or a gradual loss of strength.',
     approach: [
       'Personal care is the most intimate service we provide, and we treat it that way. Our caregivers move at your loved one’s pace, explain before they act, and protect privacy at every step. Wherever possible the same caregiver returns, because this work depends on trust.',
     ],
@@ -195,7 +195,7 @@ export const services = [
       'A calm, uncluttered, low-stimulation environment',
       'Support and guidance for the family alongside the client',
     ],
-    who: 'Adults living with Alzheimer’s disease, vascular dementia, Lewy body dementia or other memory conditions — at any stage — and the families caring for them across Rowlett, Garland, Sachse, Wylie and the wider DFW area.',
+    who: 'Adults living with Alzheimer’s disease, vascular dementia, Lewy body dementia or other memory conditions — at any stage — and the families caring for them across the Dallas–Fort Worth area, surrounding communities and East Texas.',
     approach: [
       'Memory conditions respond to consistency. The same caregiver, the same routine, the same order to the day removes an enormous amount of daily anxiety, which is why we protect caregiver continuity in these cases above all others. We do not correct or argue. If your mother believes it is 1975, we meet her there — reorienting someone by force creates distress and achieves nothing.',
       'This is non-medical supervision and personal support. We do not diagnose, treat or manage the medical side of a memory condition — that belongs with your loved one’s physician, and we work alongside them.',

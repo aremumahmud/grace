@@ -30,10 +30,11 @@ export const organizationSchema = {
     { '@type': 'City', name: 'Dallas' },
     { '@type': 'City', name: 'Fort Worth' },
     { '@type': 'AdministrativeArea', name: 'Dallas–Fort Worth Metroplex' },
+    { '@type': 'AdministrativeArea', name: 'East Texas' },
     { '@type': 'AdministrativeArea', name: 'Texas' },
   ],
   openingHours: business.openingHours,
-  paymentAccepted: 'Private pay, Medicaid, VA benefits',
+  paymentAccepted: 'Private pay, Medicaid, VA benefits, long-term care insurance',
   ...(sameAs.length ? { sameAs } : {}),
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
@@ -75,7 +76,7 @@ export function serviceSchema(service) {
     name: service.title,
     description: service.lead,
     provider: { '@id': `${business.siteUrl}/#organization` },
-    areaServed: { '@type': 'AdministrativeArea', name: 'Dallas–Fort Worth Metroplex, Texas' },
+    areaServed: { '@type': 'AdministrativeArea', name: 'Dallas–Fort Worth Metroplex, surrounding communities and East Texas' },
     url: `${business.siteUrl}/services/${service.slug}`,
   };
 }

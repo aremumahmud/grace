@@ -27,7 +27,7 @@ export default function TermsAndConditions() {
     {
       heading: 'Payment and Benefits',
       body: [
-        `We accept ${business.paymentAcceptedText}. We accept VA benefits as a payment route, but we are not accredited VA claims agents and we do not prepare or file claims. Specific care arrangements, rates and payment terms are set out in a separate service agreement provided before care begins.`,
+        `We accept private pay, Medicaid, VA benefits and long-term care insurance. If you have a long-term care insurance policy, contact us about your coverage and we will help you understand how it applies. We accept VA benefits as a payment route, but we are not accredited VA claims agents and we do not prepare or file claims. Specific care arrangements, rates and payment terms are set out in a separate service agreement provided before care begins.`,
       ],
     },
     {

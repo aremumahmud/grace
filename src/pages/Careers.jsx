@@ -20,14 +20,14 @@ const offer = [
   'Schedules built around your availability',
   'Ongoing training and supervisory support',
   'A team that answers the phone when you need us',
-  'Work close to home across DFW and surrounding areas',
+  'Work close to home across the Dallas–Fort Worth area, surrounding communities and East Texas',
 ];
 
 const openRoles = [
-  { title: 'Caregiver / Personal Care Aide', type: 'Full-time & Part-time', area: 'Rowlett & DFW' },
+  { title: 'Caregiver / Personal Care Aide', type: 'Full-time & Part-time', area: 'DFW & surrounding communities' },
   { title: 'Companion Caregiver', type: 'Part-time', area: 'Rowlett, Garland, Sachse' },
   { title: 'Dementia Care Specialist', type: 'Full-time', area: 'DFW Metroplex' },
-  { title: 'Overnight / Live-in Caregiver', type: 'Flexible', area: 'DFW & surrounding areas' },
+  { title: 'Overnight / Live-in Caregiver', type: 'Flexible', area: 'DFW & East Texas' },
 ];
 
 export default function Careers() {
@@ -37,7 +37,7 @@ export default function Careers() {
     <>
       <Seo
         title="Careers — Caregiver Jobs in Rowlett & DFW"
-        description={`Join ${business.name}. We hire caregivers for temperament as much as experience. Consistent clients, flexible schedules and real support across all of DFW and surrounding areas.`}
+        description={`Join ${business.name}. We hire caregivers for temperament as much as experience. Consistent clients, flexible schedules and real support across the Dallas–Fort Worth area, surrounding communities and East Texas.`}
         path="/careers"
         keywords="caregiver jobs Rowlett TX, senior care careers Dallas County, home care jobs, caregiver hiring"
         jsonLd={breadcrumbSchema(trail)}
@@ -64,6 +64,7 @@ export default function Careers() {
                 <span className="i"><Icon name="person" size={26} /></span>
                 <h3>{r.title}</h3>
                 <p>{r.type} · {r.area}</p>
+                <a className="role-apply" href="#apply">Apply for this role <span aria-hidden="true">→</span></a>
               </div>
             ))}
           </div>

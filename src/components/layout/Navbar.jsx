@@ -47,7 +47,7 @@ export default function Navbar() {
                       </Link>
                     ))}
                     <div className="mega-foot">
-                      Non-medical senior care in {business.address.city}, {business.address.region} — serving all of DFW and surrounding areas.{' '}
+                      Non-medical senior care serving the Dallas–Fort Worth area, surrounding communities and East Texas.{' '}
                       {business.paymentAcceptedText}.
                     </div>
                   </div>

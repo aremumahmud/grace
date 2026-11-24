@@ -6,7 +6,7 @@ export const whyChooseUs = [
   { icon: 'refresh', title: 'Exceptional, consistent caregivers', text: 'Wherever possible the same caregiver returns to the same client, so trust has a chance to build.' },
   { icon: 'shield', title: 'Screened and supervised', text: 'Background checks, reference verification and supervisory visits keep the standard consistent in every home.' },
   { icon: 'clipboard', title: 'A plan built around the individual', text: 'A written plan of care built with your family and reviewed as needs change — never a template.' },
-  { icon: 'card', title: 'Three ways to pay', text: 'Private pay, Medicaid and VA benefits. We will tell you plainly which route fits your situation.' },
+  { icon: 'card', title: 'Flexible ways to pay', text: 'Private pay, Medicaid, VA benefits and long-term care insurance. If you have a long-term care policy, contact us about your coverage — we will tell you plainly which route fits your situation.' },
 ];
 
 export const steps = [
@@ -19,7 +19,7 @@ export const trustPoints = [
   { icon: 'shield', text: 'Screened & Background-Checked' },
   { icon: 'medal', text: 'Veteran-Owned & Operated' },
   { icon: 'clock', text: 'Available 24/7' },
-  { icon: 'pin', text: 'All of DFW & Surrounding Areas' },
+  { icon: 'pin', text: 'DFW, Surrounding Communities & East Texas' },
 ];
 
 // The founders' personal story — written in the owner's voice.
@@ -41,7 +41,7 @@ export const mission =
   'To provide compassionate, dependable personal care that allows seniors to remain safe, comfortable, and independent at home while being treated with dignity and respect.';
 
 export const vision =
-  'To become a trusted senior care provider throughout DFW, known for exceptional caregivers, personalized care, and treating every client like family.';
+  'To become a trusted senior care provider throughout the Dallas–Fort Worth area, surrounding communities and East Texas, known for exceptional caregivers, personalized care, and treating every client like family.';
 
 export const testimonials = [
   {

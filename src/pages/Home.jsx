@@ -35,7 +35,7 @@ export default function Home() {
             <h1>Compassionate senior care in <span className="hl">{business.address.city}</span>.</h1>
             <p className="lead">
               {business.name} provides caregivers who help your loved one stay safe, comfortable and
-              independent at home — across {business.address.city} and all of DFW and surrounding areas.
+              independent at home — across the Dallas–Fort Worth area, surrounding communities and East Texas.
             </p>
             <div className="hero-btns">
               <Button to="/request-consultation" variant="gold">Request a Free Consultation</Button>

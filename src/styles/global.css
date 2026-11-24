@@ -206,6 +206,9 @@ li:hover > .mega, li:focus-within > .mega { display: grid; }
 .val > .i { color: var(--gold); }
 .val h3 { font-size: 18px; margin: 10px 0 7px; }
 .val p { font-size: 14px; color: var(--muted); margin: 0; }
+.role-apply { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--gold); }
+.role-apply:hover { color: var(--gold-d); gap: 9px; }
+.role-apply span { transition: transform 0.2s ease; }
 
 /* Testimonials */
 .t-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
