@@ -1,4 +1,4 @@
-import { useParams, Link, Navigate } from 'react-router-dom';
+import Link from 'next/link';
 import Seo from '../components/seo/Seo.jsx';
 import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
 import Icon from '../components/ui/Icon.jsx';
@@ -9,11 +9,10 @@ import { formatDate } from '../utils/format.js';
 import { business } from '../data/business.js';
 import { breadcrumbSchema, blogPostingSchema } from '../utils/structuredData.js';
 
-export default function BlogPost() {
-  const { slug } = useParams();
+export default function BlogPost({ slug }) {
   const post = getPost(slug);
 
-  if (!post) return <Navigate to="/blog" replace />;
+  if (!post) return null;
 
   const related = relatedPosts(slug, 3);
   const url = `${business.siteUrl}/blog/${post.slug}`;
@@ -94,12 +93,12 @@ export default function BlogPost() {
           <div className="posts">
             {related.map((r) => (
               <article className="post" key={r.slug}>
-                <Link to={`/blog/${r.slug}`} className="thumb" aria-label={r.title}>
+                <Link href={`/blog/${r.slug}`} className="thumb" aria-label={r.title}>
                   <img src={r.image} alt={r.title} loading="lazy" width="400" height="250" />
                 </Link>
                 <div className="bd">
                   <div className="cat">{r.category}</div>
-                  <h3><Link to={`/blog/${r.slug}`}>{r.title}</Link></h3>
+                  <h3><Link href={`/blog/${r.slug}`}>{r.title}</Link></h3>
                   <p>{r.excerpt}</p>
                 </div>
               </article>

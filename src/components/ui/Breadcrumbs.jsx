@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 
 /**
  * Visual breadcrumb trail. `trail` is [{ name, path }]; the last item renders
@@ -15,7 +15,7 @@ export default function Breadcrumbs({ trail }) {
               <span aria-current="page">{item.name}</span>
             ) : (
               <>
-                <Link to={item.path}>{item.name}</Link>
+                <Link href={item.path}>{item.name}</Link>
                 {' / '}
               </>
             )}

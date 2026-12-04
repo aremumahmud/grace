@@ -4,7 +4,7 @@ import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
 import SectionHeader from '../components/ui/SectionHeader.jsx';
 import Icon from '../components/ui/Icon.jsx';
 import PostCard from '../components/ui/PostCard.jsx';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { posts, categories } from '../data/blog.js';
 import { formatDate } from '../utils/format.js';
 import { business } from '../data/business.js';
@@ -68,17 +68,17 @@ export default function Blog() {
       <section style={{ paddingTop: '20px', paddingBottom: '40px' }}>
         <div className="wrap">
           <article className="post reveal" style={{ display: 'grid', gridTemplateColumns: '1.2fr 1fr', alignItems: 'stretch' }}>
-            <Link to={`/blog/${featured.slug}`} className="thumb" aria-label={featured.title} style={{ aspectRatio: 'auto' }}>
+            <Link href={`/blog/${featured.slug}`} className="thumb" aria-label={featured.title} style={{ aspectRatio: 'auto' }}>
               <img src={featured.image} alt={featured.title} width="640" height="400" />
             </Link>
             <div className="bd" style={{ padding: '32px' }}>
               <div className="cat">Featured · {featured.category}</div>
               <h2 style={{ fontSize: '28px', marginBottom: '12px' }}>
-                <Link to={`/blog/${featured.slug}`}>{featured.title}</Link>
+                <Link href={`/blog/${featured.slug}`}>{featured.title}</Link>
               </h2>
               <p>{featured.excerpt}</p>
               <div className="meta" style={{ marginTop: '14px' }}>{formatDate(featured.date)}</div>
-              <Link to={`/blog/${featured.slug}`} className="more" style={{ marginTop: '16px' }}>
+              <Link href={`/blog/${featured.slug}`} className="more" style={{ marginTop: '16px' }}>
                 Read article <span className="i"><Icon name="arrow" size={15} /></span>
               </Link>
             </div>
@@ -140,7 +140,7 @@ export default function Blog() {
       <section className="center" style={{ paddingBottom: '60px' }}>
         <div className="wrap">
           <SectionHeader eyebrow="Questions about care?" icon="phone" title={`Call ${business.phone} for a free consultation`} />
-          <Link to="/request-consultation" className="btn btn-g">Request a Consultation</Link>
+          <Link href="/request-consultation" className="btn btn-g">Request a Consultation</Link>
         </div>
       </section>
     </>

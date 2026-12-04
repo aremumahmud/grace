@@ -1,15 +1,22 @@
 import { useEffect, useState } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import Link from 'next/link';
+import { useRouter } from 'next/router';
 import Icon from '../ui/Icon.jsx';
 import { business } from '../../data/business.js';
 import { mainNav } from '../../data/navigation.js';
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  const { pathname } = useLocation();
+  const router = useRouter();
+  const pathname = router.pathname;
+
+  // Active when the path equals the link, or is nested beneath it
+  // (e.g. /services/personal-care keeps "Services" active).
+  const isActive = (to) =>
+    to === '/' ? pathname === '/' : pathname === to || pathname.startsWith(`${to}/`);
 
   // Close the mobile menu on navigation.
-  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => setOpen(false), [router.asPath]);
 
   // Lock body scroll while the mobile menu is open.
   useEffect(() => {
@@ -20,7 +27,7 @@ export default function Navbar() {
   return (
     <header>
       <div className="wrap nav">
-        <Link className="brand" to="/" aria-label={`${business.name} — home`}>
+        <Link className="brand" href="/" aria-label={`${business.name} — home`}>
           <img src="/images/logo.png" alt={business.name} width="68" height="68" />
         </Link>
 
@@ -29,16 +36,12 @@ export default function Navbar() {
             {mainNav.map((item) =>
               item.children ? (
                 <li key={item.to}>
-                  <NavLink
-                    to={item.to}
-                    className={({ isActive }) => `navlink${isActive ? ' active' : ''}`}
-                    end={false}
-                  >
+                  <Link href={item.to} className={`navlink${isActive(item.to) ? ' active' : ''}`}>
                     {item.label} <Icon name="chevron" size={14} />
-                  </NavLink>
+                  </Link>
                   <div className="mega" role="menu">
                     {item.children.map((child) => (
-                      <Link key={child.to} to={child.to} role="menuitem">
+                      <Link key={child.to} href={child.to} role="menuitem">
                         <span className="i"><Icon name={child.icon} size={19} /></span>
                         <span>
                           <b>{child.label}</b>
@@ -54,13 +57,9 @@ export default function Navbar() {
                 </li>
               ) : (
                 <li key={item.to}>
-                  <NavLink
-                    to={item.to}
-                    className={({ isActive }) => (isActive ? 'active' : undefined)}
-                    end={item.to === '/'}
-                  >
+                  <Link href={item.to} className={isActive(item.to) ? 'active' : undefined}>
                     {item.label}
-                  </NavLink>
+                  </Link>
                 </li>
               )
             )}
@@ -72,7 +71,7 @@ export default function Navbar() {
             <span className="i"><Icon name="phone" size={16} /></span>
             <span>{business.phone}</span>
           </a>
-          <Link className="btn btn-g" to="/request-consultation">
+          <Link className="btn btn-g" href="/request-consultation">
             Free Consultation
           </Link>
           <button

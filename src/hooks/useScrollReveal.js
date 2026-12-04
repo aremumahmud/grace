@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useRouter } from 'next/router';
 
 /**
  * Resilient scroll-reveal.
@@ -11,7 +11,7 @@ import { useLocation } from 'react-router-dom';
  * guarantees content is never left hidden if observers are unavailable.
  */
 export default function useScrollReveal() {
-  const { pathname } = useLocation();
+  const { asPath } = useRouter();
 
   useEffect(() => {
     const supported = 'IntersectionObserver' in window;
@@ -70,5 +70,5 @@ export default function useScrollReveal() {
       clearTimeout(t1);
       clearTimeout(safety);
     };
-  }, [pathname]);
+  }, [asPath]);
 }

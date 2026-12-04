@@ -1,4 +1,4 @@
-import { useParams, Link, Navigate } from 'react-router-dom';
+import Link from 'next/link';
 import Seo from '../components/seo/Seo.jsx';
 import Breadcrumbs from '../components/ui/Breadcrumbs.jsx';
 import Button from '../components/ui/Button.jsx';
@@ -8,11 +8,10 @@ import { getService, services } from '../data/services.js';
 import { business } from '../data/business.js';
 import { breadcrumbSchema, serviceSchema } from '../utils/structuredData.js';
 
-export default function ServiceDetail() {
-  const { slug } = useParams();
+export default function ServiceDetail({ slug }) {
   const service = getService(slug);
 
-  if (!service) return <Navigate to="/services" replace />;
+  if (!service) return null;
 
   const others = services.filter((s) => s.slug !== slug).slice(0, 3);
   const trail = [
@@ -66,7 +65,7 @@ export default function ServiceDetail() {
           <aside className="aside">
             <h4>Explore other services</h4>
             {others.map((o) => (
-              <Link key={o.slug} to={`/services/${o.slug}`}>
+              <Link key={o.slug} href={`/services/${o.slug}`}>
                 <span className="i"><Icon name={o.icon} size={17} /></span>
                 <span><b>{o.title}</b><span>{o.short}</span></span>
               </Link>

@@ -5,18 +5,21 @@
   "type": "module",
   "description": "Grace & Valor Senior Care — compassionate non-medical senior care in Rowlett, TX.",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
   "dependencies": {
+    "next": "^14.2.15",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-helmet-async": "^2.0.5",
-    "react-router-dom": "^6.26.2"
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.1",
-    "vite": "^5.4.8"
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^14.2.15"
+  },
+  "engines": {
+    "node": ">=18.18.0"
   }
 }

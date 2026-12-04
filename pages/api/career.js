@@ -1,6 +1,6 @@
-import { getConfig, sendNotificationEmail, upsertContact } from './utils/brevo.js';
-import { isValidEmail, isValidPhone, isNonEmpty, sanitize } from './utils/validate.js';
-import { readJsonBody, isSpam, requirePost, ok, fail } from './utils/http.js';
+import { getConfig, sendNotificationEmail, upsertContact } from '../../lib/brevo.js';
+import { isValidEmail, isValidPhone, isNonEmpty, sanitize } from '../../lib/validate.js';
+import { readJsonBody, isSpam, requirePost, ok, fail } from '../../lib/http.js';
 
 export const config = {
   api: { bodyParser: { sizeLimit: '6mb' } }, // allow a résumé attachment

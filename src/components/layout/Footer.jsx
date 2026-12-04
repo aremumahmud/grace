@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import Icon from '../ui/Icon.jsx';
 import { business } from '../../data/business.js';
 import { footerServiceLinks, footerCompanyLinks, footerLegalLinks } from '../../data/navigation.js';
@@ -27,7 +27,7 @@ export default function Footer() {
             <h4>Services</h4>
             <ul>
               {footerServiceLinks.map((l) => (
-                <li key={l.to}><Link to={l.to}>{l.label}</Link></li>
+                <li key={l.to}><Link href={l.to}>{l.label}</Link></li>
               ))}
             </ul>
           </div>
@@ -36,10 +36,10 @@ export default function Footer() {
             <h4>Company</h4>
             <ul>
               {footerCompanyLinks.map((l) => (
-                <li key={l.to}><Link to={l.to}>{l.label}</Link></li>
+                <li key={l.to}><Link href={l.to}>{l.label}</Link></li>
               ))}
               {footerLegalLinks.map((l) => (
-                <li key={l.to}><Link to={l.to}>{l.label}</Link></li>
+                <li key={l.to}><Link href={l.to}>{l.label}</Link></li>
               ))}
             </ul>
           </div>

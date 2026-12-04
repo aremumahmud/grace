@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+import Head from 'next/head';
 import { business } from '../../data/business.js';
 
 const DEFAULT_TITLE = `${business.name} — Compassionate In-Home Senior Care in ${business.address.city}, ${business.address.region}`;
@@ -25,7 +25,7 @@ export default function Seo({
   const schemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
   return (
-    <Helmet prioritizeSeoTags>
+    <Head>
       <title>{fullTitle}</title>
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
@@ -48,10 +48,12 @@ export default function Seo({
       <meta name="twitter:image" content={ogImage} />
 
       {schemas.map((schema, i) => (
-        <script type="application/ld+json" key={i}>
-          {JSON.stringify(schema)}
-        </script>
+        <script
+          type="application/ld+json"
+          key={i}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
       ))}
-    </Helmet>
+    </Head>
   );
 }

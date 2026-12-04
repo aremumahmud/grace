@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import Seo from '../components/seo/Seo.jsx';
 import Icon from '../components/ui/Icon.jsx';
 import Button from '../components/ui/Button.jsx';
